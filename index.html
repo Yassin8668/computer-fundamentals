@@ -63,6 +63,9 @@
   .btn:disabled{opacity:.4; cursor:not-allowed;}
   .btn.primary{background:#e8e9ea; color:#17191b; border-color:#e8e9ea; font-weight:700;}
   .btn.primary:hover{background:#fff;}
+  a.btn{text-decoration:none; display:inline-block;}
+  .xlink{margin-top:26px;}
+  .xlink p{color:var(--muted); margin:6px 0 14px;}
   /* کوییز */
   .quizQ{background:var(--bg2); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-top:12px;}
   .quizQ .q{font-weight:700; font-size:.95rem; margin-bottom:10px;}
@@ -141,6 +144,7 @@
     <div class="card" id="finishBanner" hidden>
       <div class="big">سفر کامل شد</div>
       <p id="finishText">هر هشت مرحله را گذراندی. حالا وقتی به یک کامپیوتر نگاه می‌کنی، فقط یک جعبه نمی‌بینی؛ مغز، حافظه، جاده‌ها و زبان صفر و یکش را می‌شناسی.</p>
+      <a class="btn primary" href="https://yassin8668.github.io/number-base-converter/" style="margin-left:8px;">قدم بعدی: تمرین دستگاه‌های عددی ←</a>
       <button class="btn resetBtn" id="resetBtn2">شروع دوباره‌ی سفر (پاک‌کردن پیشرفت)</button>
     </div>
   </section>
@@ -180,6 +184,13 @@
       <p id="exploreText">در تصویر بالا، قطعات اصلی یک کامپیوتر رومیزی کنار هم نشسته‌اند: پردازنده، حافظه‌ی موقت، کارت گرافیک، حافظه‌ی دائمی، مادربورد، منبع تغذیه و فن. روی هر کدام بزن.</p>
       <div class="chips" id="exploreChips"></div>
     </div>
+  </section>
+
+  <!-- پیوند به سایت همراه -->
+  <section class="card xlink">
+    <h2>قدم بعدی: تمرین دستگاه‌های عددی</h2>
+    <p>در مرحله‌ی آخر این سفر با صفر و یک و باینری آشنا شدی. حالا وقتشه خودت دست‌به‌کار بشی: در سایت همراه، تبدیل بین مبناهای ۲ و ۸ و ۱۰ و ۱۶ را با عددهای تصادفی تمرین می‌کنی، چالش زمان‌دار و رکورد داری و آموزش قدم‌به‌قدم تبدیل‌ها را هم می‌خوانی.</p>
+    <a class="btn primary" href="https://yassin8668.github.io/number-base-converter/">رفتن به تمرین دستگاه‌های عددی ←</a>
   </section>
 
   <footer>مبانی کامپیوتر — یادگیری با دیدن، قدم‌به‌قدم و بازی‌وار. بدون ثبت‌نام؛ پیشرفت فقط روی دستگاه خودت ذخیره می‌شود.</footer>
